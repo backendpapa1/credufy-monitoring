@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+redis
+opencv-python
+numpy
+requests
+python-multipart
+pydantic
+python-dotenv
+opencv-contrib-python
